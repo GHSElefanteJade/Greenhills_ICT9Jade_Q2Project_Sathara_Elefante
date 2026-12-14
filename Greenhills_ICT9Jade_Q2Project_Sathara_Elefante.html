@@ -1,0 +1,487 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC LP</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #173b2c;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45)),
+            url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/20f7dd81-6dfc-4b31-a83e-c0e2b3b1acc5/O.B.+Montessori+Center+Program+-+Grade+School+Intermediate");
+            background-size: cover;
+            background-position: center;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .page {
+            display: none;
+            padding-bottom: 50px;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        .section-title {
+            color: #173b2c;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .program-card {
+            height: 100%;
+            border: none;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+        }
+
+        .program-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .btn-obmc {
+            background-color: #173b2c;
+            color: white;
+        }
+
+        .btn-obmc:hover {
+            background-color: #285b43;
+            color: white;
+        }
+
+        footer {
+            background-color: #173b2c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#" onclick="showPage('home')">OBMC</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="showPage('home')">Home Page</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="showPage('courses')">Courses Offered</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="showPage('enroll')">Enroll Now</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="showPage('contact')">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" onclick="showPage('about')">About the Creator</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div id="home" class="page active">
+
+    <section class="hero">
+        <div class="container">
+            <h1>O.B. Montessori Center</h1>
+            <p class="fs-5">A place where students learn, grow, and discover their potential.</p>
+            <button class="btn btn-light mt-3" onclick="showPage('courses')">
+                Explore Our Programs
+            </button>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6">
+                <h2 class="section-title">Welcome to OBMC</h2>
+                <p>
+                    O.B. Montessori Center provides an educational environment
+                    where students develop independence, responsibility,
+                    confidence, and a love for learning.
+                </p>
+                <p>
+                    Through the Montessori approach, learners are encouraged
+                    to explore their interests, develop practical skills,
+                    and become responsible members of their communities.
+                </p>
+                <button class="btn btn-obmc" onclick="showPage('courses')">
+                    View Our Programs
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/20f7dd81-6dfc-4b31-a83e-c0e2b3b1acc5/O.B.+Montessori+Center+Program+-+Grade+School+Intermediate"
+                     class="img-fluid rounded shadow"
+                     alt="O.B. Montessori Center">
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-4">
+        <h2 class="section-title text-center">Our Grade Levels</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg"
+                         class="card-img-top" alt="Casa">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Casa</h5>
+                        <p class="text-muted">Ages 3–5</p>
+                        <p>Introduces young learners to independence, exploration, and foundational learning through hands-on activities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/657faeff-12bc-4b51-8191-a96f7179912d/PRIMARY+PROGRAM+4+-+RAF07977.JPG"
+                         class="card-img-top" alt="Primary Grade School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Primary Grade School</h5>
+                        <p class="text-muted">Ages 6–8</p>
+                        <p>Strengthens basic academic skills while developing curiosity, confidence, and a love for learning.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/20f7dd81-6dfc-4b31-a83e-c0e2b3b1acc5/HOME+-++INTERMEDIATE+-+JAR_2646a.jpg"
+                         class="card-img-top" alt="Intermediate Grade School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Intermediate Grade School</h5>
+                        <p class="text-muted">Ages 9–12</p>
+                        <p>Encourages critical thinking, collaboration, and a deeper understanding of different academic subjects.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg"
+                         class="card-img-top" alt="Junior High School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Junior High School</h5>
+                        <p class="text-muted">Ages 13–16</p>
+                        <p>Develops academic knowledge, personal responsibility, and skills that prepare students for higher education.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/94a0554e-f0cc-4c44-a0b2-7cb83b863254/O.B.+Montessori+Center+Program+-+Senior+High+School"
+                         class="card-img-top" alt="Senior High School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Senior High School</h5>
+                        <p class="text-muted">Ages 17–18</p>
+                        <p>Prepares students for college, future careers, and life beyond high school through specialized learning experiences.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</div>
+
+<div id="courses" class="page">
+    <section class="container py-5">
+        <h1 class="section-title text-center">Courses Offered</h1>
+        <p class="text-center mb-5">
+            Explore the educational programs offered at O.B. Montessori Center.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg" alt="Casa">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Casa</h5>
+                        <p class="text-muted">Ages 3–5</p>
+                        <p>Builds early learning skills through exploration, practical activities, and discovery.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/657faeff-12bc-4b51-8191-a96f7179912d/PRIMARY+PROGRAM+4+-+RAF07977.JPG" alt="Primary Grade School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Primary Grade School</h5>
+                        <p class="text-muted">Ages 6–8</p>
+                        <p>Develops essential academic skills and encourages curiosity and independence.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/20f7dd81-6dfc-4b31-a83e-c0e2b3b1acc5/HOME+-++INTERMEDIATE+-+JAR_2646a.jpg" alt="Intermediate Grade School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Intermediate Grade School</h5>
+                        <p class="text-muted">Ages 9–12</p>
+                        <p>Promotes collaboration, critical thinking, and deeper academic understanding.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg" alt="Junior High School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Junior High School</h5>
+                        <p class="text-muted">Ages 13–16</p>
+                        <p>Builds knowledge, responsibility, and skills for future academic challenges.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card program-card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/94a0554e-f0cc-4c44-a0b2-7cb83b863254/O.B.+Montessori+Center+Program+-+Senior+High+School" alt="Senior High School">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Senior High School</h5>
+                        <p class="text-muted">Ages 17–18</p>
+                        <p>Prepares learners for college, career opportunities, and adulthood.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</div>
+
+<div id="enroll" class="page">
+    <section class="container py-5">
+        <h1 class="section-title text-center">Enroll Now</h1>
+        <p class="text-center mb-4">Interested in joining OBMC? Fill out the form below.</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <form onsubmit="event.preventDefault(); alert('Thank you for your interest in OBMC! This is a sample form.');">
+
+                    <div class="mb-3">
+                        <label class="form-label">Student's Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Parent/Guardian Name</label>
+                        <input type="text" class="form-control" placeholder="Enter parent or guardian name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="Enter email address" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Contact Number</label>
+                        <input type="tel" class="form-control" placeholder="Enter contact number" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Grade Level</label>
+                        <select class="form-select" required>
+                            <option value="">Choose a grade level</option>
+                            <option>Casa</option>
+                            <option>Primary Grade School</option>
+                            <option>Intermediate Grade School</option>
+                            <option>Junior High School</option>
+                            <option>Senior High School</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Additional Information</label>
+                        <textarea class="form-control" rows="4" placeholder="Write your message here"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-obmc w-100">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="contact" class="page">
+    <section class="container py-5">
+        <h1 class="section-title text-center">Contact Us</h1>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <h4 class="fw-bold">School Information</h4>
+                <p><strong>School:</strong> O.B. Montessori Center</p>
+                <p><strong>Website:</strong>
+                    <a href="https://www.obmontessori.edu.ph/" target="_blank">
+                        www.obmontessori.edu.ph
+                    </a>
+                </p>
+
+                <p>For campus schedules, admissions, and other inquiries, please visit the official OBMC website.</p>
+
+                <h4 class="fw-bold mt-4">School Schedule</h4>
+
+                <table class="table table-bordered table-striped">
+                    <thead class="table-success">
+                        <tr>
+                            <th>Day</th>
+                            <th>Schedule</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday–Friday</td>
+                            <td>Regular school days</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday–Sunday</td>
+                            <td>Weekend</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="small text-muted">Please confirm specific school hours with the campus.</p>
+            </div>
+
+            <div class="col-md-6">
+                <h4 class="fw-bold">Send Us a Message</h4>
+
+                <form onsubmit="event.preventDefault(); alert('Thank you for contacting OBMC! This is a sample form.');">
+                    <div class="mb-3">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Subject</label>
+                        <input type="text" class="form-control" placeholder="Enter subject" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="5" placeholder="Write your message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-obmc w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="about" class="page">
+    <section class="container py-5">
+        <h1 class="section-title text-center">About the Creator</h1>
+
+        <div class="row justify-content-center align-items-center g-4">
+            <div class="col-md-4 text-center">
+                <img src="https://via.placeholder.com/300"
+                     class="img-fluid rounded-circle shadow"
+                     style="width: 200px; height: 200px; object-fit: cover;"
+                     alt="Student Creator">
+            </div>
+
+            <div class="col-md-6">
+                <h3 class="fw-bold">Student Creator</h3>
+                <p>
+                    Hello! I am a student of O.B. Montessori Center.
+                    This website was created as part of my ICT project
+                    to demonstrate my understanding of HTML and Bootstrap.
+                </p>
+
+                <p>
+                    Through this project, I learned how to organize website
+                    content, use navigation bars, add images, create forms,
+                    and design responsive web pages.
+                </p>
+
+                <h5 class="fw-bold mt-3">About This Project</h5>
+                <p>
+                    This website presents information about OBMC,
+                    its educational programs, enrollment, and contact
+                    information in a simple and organized layout.
+                </p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p class="mb-1">O.B. Montessori Center</p>
+    <p class="mb-0">Learning Today, Leading Tomorrow</p>
+    <small>Created for the ICT Website Project</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showPage(pageId) {
+        let pages = document.querySelectorAll(".page");
+
+        pages.forEach(function(page) {
+            page.classList.remove("active");
+        });
+
+        document.getElementById(pageId).classList.add("active");
+
+        window.scrollTo(0, 0);
+
+        let navbar = document.getElementById("navbarMenu");
+        let menu = bootstrap.Collapse.getInstance(navbar);
+
+        if (menu) {
+            menu.hide();
+        }
+    }
+</script>
+
+</body>
+</html>
